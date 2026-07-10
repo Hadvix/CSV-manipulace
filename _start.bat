@@ -1,1 +1,2 @@
 node cleancsv.js
+pause
